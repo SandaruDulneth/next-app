@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import WikiEditor from "@/components/wiki-editor";
-import { getArticleById } from "@/lib/data/article";
+import { getArticleById } from "@/lib/data/articles";
 import { stackServerApp } from "@/stack/server";
 
 interface EditArticlePageProps {

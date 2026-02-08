@@ -1,6 +1,6 @@
 import { WikiCard } from "@/components/ui/wiki-card";
 
-import { getArticles } from "@/lib/data/article";
+import { getArticles } from "@/lib/data/articles";
 
 export default async function Home() {
   const articles = await getArticles();
